@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "frost-dark",
+  "name": {
+    "ja": "フロスト ダーク",
+    "en": "Frost Dark"
+  },
+  "author": "wiip",
+  "appearance": "dark",
+  "glass": {
+    "blur_radius": 28.0,
+    "tint": "#1E1E22",
+    "tint_alpha": 0.42,
+    "saturation": 1.4,
+    "noise": 0.04,
+    "border_color": "#FFFFFF",
+    "border_alpha": 0.28,
+    "border_width": 1.0,
+    "shadow": 0.35,
+    "shadow_radius": 24.0,
+    "corner_radius": 14.0
+  },
+  "radial": {
+    "radius": 110,
+    "inner_radius": 38,
+    "shape": "circle",
+    "segment_alpha": 0.1,
+    "active_color": "#4C8DFF",
+    "active_alpha": 0.85,
+    "glow": 0.5,
+    "show_label": false,
+    "label_color": "#FFFFFF"
+  },
+  "preview": {
+    "padding": 8,
+    "corner_radius": 14,
+    "border_width": 1.5,
+    "border_color": "#FFFFFF",
+    "border_alpha": 0.6,
+    "fill_color": "#4C8DFF",
+    "fill_alpha": 0.18,
+    "use_glass": true
+  },
+  "ui": {
+    "accent": "#4C8DFF",
+    "text": "#FFFFFF",
+    "text_secondary": "#C2C2CC",
+    "control_fill": "#FFFFFF",
+    "control_fill_alpha": 0.08,
+    "separator": "#FFFFFF",
+    "separator_alpha": 0.1,
+    "window_tint": "#1E1E22",
+    "window_tint_alpha": 0.6
+  },
+  "motion": {
+    "duration_ms": 180,
+    "easing": "out-cubic"
+  }
+}

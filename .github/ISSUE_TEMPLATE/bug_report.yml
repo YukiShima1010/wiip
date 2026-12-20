@@ -1,0 +1,46 @@
+name: Bug report / 不具合の報告
+description: Something does not work as expected / 期待どおりに動かない
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Security problems: please use **Security → Report a vulnerability** instead (see SECURITY.md).
+        セキュリティの問題は Issue ではなく **Security → Report a vulnerability** から報告してください。
+  - type: input
+    id: version
+    attributes:
+      label: wiip version / バージョン
+      description: Settings → About / 設定 → 情報
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version / Windows のバージョン
+      placeholder: Windows 11 24H2 (26100)
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / 再現手順
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and actual behavior / 期待した動作と実際の動作
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log (optional) / ログ（任意）
+      description: "%APPDATA%\\wiip\\logs\\wiip.log — please remove anything private / 個人的な情報は消してください"
+      render: text

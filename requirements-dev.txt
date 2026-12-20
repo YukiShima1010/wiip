@@ -1,0 +1,6 @@
+# Development, tests and Windows build (pinned).
+-r requirements.txt
+pytest==9.2.0
+pyinstaller==6.22.3
+pillow==13.0.0
+ruff==0.14.10

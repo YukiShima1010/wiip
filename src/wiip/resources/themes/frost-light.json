@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "frost-light",
+  "name": {
+    "ja": "フロスト ライト",
+    "en": "Frost Light"
+  },
+  "author": "wiip",
+  "appearance": "light",
+  "glass": {
+    "blur_radius": 28.0,
+    "tint": "#FFFFFF",
+    "tint_alpha": 0.35,
+    "saturation": 1.5,
+    "noise": 0.04,
+    "border_color": "#FFFFFF",
+    "border_alpha": 0.7,
+    "border_width": 1.0,
+    "shadow": 0.25,
+    "shadow_radius": 24.0,
+    "corner_radius": 14.0
+  },
+  "radial": {
+    "radius": 110,
+    "inner_radius": 38,
+    "shape": "circle",
+    "segment_alpha": 0.18,
+    "active_color": "#0A84FF",
+    "active_alpha": 0.85,
+    "glow": 0.5,
+    "show_label": false,
+    "label_color": "#1C1C1E"
+  },
+  "preview": {
+    "padding": 8,
+    "corner_radius": 14,
+    "border_width": 1.5,
+    "border_color": "#0A84FF",
+    "border_alpha": 0.6,
+    "fill_color": "#0A84FF",
+    "fill_alpha": 0.18,
+    "use_glass": true
+  },
+  "ui": {
+    "accent": "#0A84FF",
+    "text": "#1C1C1E",
+    "text_secondary": "#55555C",
+    "control_fill": "#000000",
+    "control_fill_alpha": 0.06,
+    "separator": "#000000",
+    "separator_alpha": 0.1,
+    "window_tint": "#F5F5F7",
+    "window_tint_alpha": 0.6
+  },
+  "motion": {
+    "duration_ms": 180,
+    "easing": "out-cubic"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "crystal",
+  "name": {
+    "ja": "クリスタル",
+    "en": "Crystal"
+  },
+  "author": "wiip",
+  "appearance": "light",
+  "glass": {
+    "blur_radius": 20.0,
+    "tint": "#FFFFFF",
+    "tint_alpha": 0.12,
+    "saturation": 1.6,
+    "noise": 0.04,
+    "border_color": "#FFFFFF",
+    "border_alpha": 0.9,
+    "border_width": 1.5,
+    "shadow": 0.18,
+    "shadow_radius": 24.0,
+    "corner_radius": 14.0
+  },
+  "radial": {
+    "radius": 110,
+    "inner_radius": 38,
+    "shape": "circle",
+    "segment_alpha": 0.1,
+    "active_color": "#5AC8FA",
+    "active_alpha": 0.85,
+    "glow": 0.7,
+    "show_label": false,
+    "label_color": "#1C1C1E"
+  },
+  "preview": {
+    "padding": 8,
+    "corner_radius": 14,
+    "border_width": 1.5,
+    "border_color": "#FFFFFF",
+    "border_alpha": 0.6,
+    "fill_color": "#5AC8FA",
+    "fill_alpha": 0.12,
+    "use_glass": true
+  },
+  "ui": {
+    "accent": "#32ADE6",
+    "text": "#1C1C1E",
+    "text_secondary": "#55555C",
+    "control_fill": "#000000",
+    "control_fill_alpha": 0.06,
+    "separator": "#000000",
+    "separator_alpha": 0.1,
+    "window_tint": "#F5F5F7",
+    "window_tint_alpha": 0.5
+  },
+  "motion": {
+    "duration_ms": 180,
+    "easing": "out-cubic"
+  }
+}

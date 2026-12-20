@@ -1,0 +1,20 @@
+# パブリック（YukiShima1010/wiip）だけで除外するもの。
+# 使い方: このファイルの中身を .git/info/exclude にコピーする（packaging/setup-public-git.ps1 が行う）。
+# .gitignore に書かないのは、同じ作業ツリーをプライベート側（wiip-private）でコミットするとき、
+# これらを除外したくないため。
+# CI（.github/workflows/ci.yml の public-guard）が、これらがパブリックに入っていないか検査する。
+
+# 参照用の macOS 版 Loop（GPL-3.0）。.gitignore でも除外済みだが、絶対に公開しないため CI でも検査する
+/Loop/
+/.claude/
+/CLAUDE.md
+/TASKLIST.md
+/docs/review/
+/docs/agent/
+/press/
+/spikes/
+/src/radial_mock/
+# 旧モック（radial_mock）のテスト
+/tests/test_direction.py
+/tests/test_layout.py
+/tests/test_trigger.py

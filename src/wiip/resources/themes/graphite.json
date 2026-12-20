@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "graphite",
+  "name": {
+    "ja": "グラファイト",
+    "en": "Graphite"
+  },
+  "author": "wiip",
+  "appearance": "dark",
+  "glass": {
+    "blur_radius": 28.0,
+    "tint": "#2A2A2D",
+    "tint_alpha": 0.5,
+    "saturation": 1.0,
+    "noise": 0.04,
+    "border_color": "#FFFFFF",
+    "border_alpha": 0.18,
+    "border_width": 1.0,
+    "shadow": 0.45,
+    "shadow_radius": 24.0,
+    "corner_radius": 14.0
+  },
+  "radial": {
+    "radius": 110,
+    "inner_radius": 38,
+    "shape": "circle",
+    "segment_alpha": 0.1,
+    "active_color": "#B0B0B8",
+    "active_alpha": 0.75,
+    "glow": 0.25,
+    "show_label": false,
+    "label_color": "#FFFFFF"
+  },
+  "preview": {
+    "padding": 8,
+    "corner_radius": 14,
+    "border_width": 1.5,
+    "border_color": "#D0D0D6",
+    "border_alpha": 0.6,
+    "fill_color": "#B0B0B8",
+    "fill_alpha": 0.12,
+    "use_glass": true
+  },
+  "ui": {
+    "accent": "#B0B0B8",
+    "text": "#FFFFFF",
+    "text_secondary": "#C2C2CC",
+    "control_fill": "#FFFFFF",
+    "control_fill_alpha": 0.08,
+    "separator": "#FFFFFF",
+    "separator_alpha": 0.1,
+    "window_tint": "#2A2A2D",
+    "window_tint_alpha": 0.6
+  },
+  "motion": {
+    "duration_ms": 180,
+    "easing": "out-cubic"
+  }
+}

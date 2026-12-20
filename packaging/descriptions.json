@@ -1,0 +1,22 @@
+{
+  "wiip.exe": {
+    "en-US": "wiip - window manager",
+    "ja": "wiip — ウィンドウ配置ツール",
+    "zh-CN": "wiip — 窗口管理工具",
+    "es": "wiip — gestor de ventanas",
+    "de": "wiip — Fensterverwaltung",
+    "fr": "wiip — gestionnaire de fenêtres",
+    "ko": "wiip — 창 관리 도구",
+    "pt-BR": "wiip — gerenciador de janelas"
+  },
+  "wiip-cli.exe": {
+    "en-US": "wiip - command line",
+    "ja": "wiip — コマンドライン",
+    "zh-CN": "wiip — 命令行",
+    "es": "wiip — línea de comandos",
+    "de": "wiip — Befehlszeile",
+    "fr": "wiip — ligne de commande",
+    "ko": "wiip — 명령줄",
+    "pt-BR": "wiip — linha de comando"
+  }
+}

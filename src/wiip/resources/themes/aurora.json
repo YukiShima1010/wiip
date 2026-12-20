@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "aurora",
+  "name": {
+    "ja": "オーロラ",
+    "en": "Aurora"
+  },
+  "author": "wiip",
+  "appearance": "dark",
+  "glass": {
+    "blur_radius": 28.0,
+    "tint": "#141A33",
+    "tint_alpha": 0.4,
+    "saturation": 1.8,
+    "noise": 0.04,
+    "border_color": "#BFA8FF",
+    "border_alpha": 0.35,
+    "border_width": 1.0,
+    "shadow": 0.35,
+    "shadow_radius": 24.0,
+    "corner_radius": 14.0
+  },
+  "radial": {
+    "radius": 110,
+    "inner_radius": 38,
+    "shape": "circle",
+    "segment_alpha": 0.12,
+    "active_color": "#7A6BFF",
+    "active_alpha": 0.85,
+    "glow": 0.85,
+    "show_label": false,
+    "label_color": "#FFFFFF"
+  },
+  "preview": {
+    "padding": 8,
+    "corner_radius": 14,
+    "border_width": 1.5,
+    "border_color": "#5EE6C8",
+    "border_alpha": 0.6,
+    "fill_color": "#7A6BFF",
+    "fill_alpha": 0.2,
+    "use_glass": true
+  },
+  "ui": {
+    "accent": "#8F82FF",
+    "text": "#FFFFFF",
+    "text_secondary": "#C2C2CC",
+    "control_fill": "#FFFFFF",
+    "control_fill_alpha": 0.08,
+    "separator": "#FFFFFF",
+    "separator_alpha": 0.1,
+    "window_tint": "#141A33",
+    "window_tint_alpha": 0.6
+  },
+  "motion": {
+    "duration_ms": 180,
+    "easing": "out-back"
+  }
+}

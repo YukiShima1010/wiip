@@ -1,0 +1,49 @@
+# 共通の除外（パブリック・プライベートの両方）
+# パブリック専用の除外（設計書など）は .git/info/exclude に書く。packaging/public-exclude.txt を参照。
+
+# 退避した別リポジトリの .git など（ルート直下の __ で始まるものだけ。__init__.py は巻き込まない）
+/__*
+
+# 参照用にクローンした macOS 版 Loop（別リポジトリ・GPL-3.0）
+/Loop/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# ビルド成果物（packaging/wiip.spec は管理する）
+/build/
+/dist/
+*.spec
+!/packaging/*.spec
+
+# 署名の鍵・証明書（絶対に上げない）
+*.pfx
+*.p12
+*.cer
+*.pvk
+*.key
+*.pem
+/packaging/certs/
+
+# ローカルの作業用
+.claude/settings.local.json
+/assets/_incoming/
+.scratch_home/
+/spikes/out/
+.env
+.env.*
+
+# OS・エディタ
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/

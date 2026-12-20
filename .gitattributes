@@ -1,0 +1,9 @@
+# 改行コードをそろえる（Windows でも LF で保存。PowerShell スクリプトだけ CRLF）
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.png binary
+*.ico binary
+*.gif binary
+*.ttf binary
+*.ttc binary

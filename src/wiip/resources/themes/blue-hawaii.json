@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "blue-hawaii",
+  "name": {
+    "ja": "ブルーハワイ",
+    "en": "Blue Hawaii"
+  },
+  "author": "",
+  "appearance": "light",
+  "glass": {
+    "blur_radius": 5.0,
+    "tint": "#00FFFF",
+    "tint_alpha": 0.17,
+    "saturation": 1.6,
+    "noise": 0.03,
+    "border_color": "#FFFFFF",
+    "border_alpha": 1.0,
+    "border_width": 2.0,
+    "shadow": 0.18,
+    "shadow_radius": 24.0,
+    "corner_radius": 14.0
+  },
+  "radial": {
+    "radius": 110,
+    "inner_radius": 38,
+    "shape": "circle",
+    "segment_alpha": 0.1,
+    "active_color": "#5AC8FA",
+    "active_alpha": 0.85,
+    "glow": 0.7,
+    "show_label": false,
+    "label_color": "#FFFFFF"
+  },
+  "preview": {
+    "padding": 8,
+    "corner_radius": 14,
+    "border_width": 1.5,
+    "border_color": "#FFFFFF",
+    "border_alpha": 0.6,
+    "fill_color": "#5AC8FA",
+    "fill_alpha": 0.12,
+    "use_glass": true
+  },
+  "ui": {
+    "accent": "#00AAFF",
+    "text": "#0B2A45",
+    "text_secondary": "#35607F",
+    "control_fill": "#000000",
+    "control_fill_alpha": 0.06,
+    "separator": "#000000",
+    "separator_alpha": 0.1,
+    "window_tint": "#EAF6FF",
+    "window_tint_alpha": 0.5
+  },
+  "motion": {
+    "duration_ms": 180,
+    "easing": "out-cubic"
+  }
+}

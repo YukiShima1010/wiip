@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wiip"
+# src/wiip/__init__.py の __version__ と同じ値にする（tests/test_release.py が検査する）
+version = "1.0.0"
+description = "Windows window manager with a radial menu and frosted-glass UI"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [{ name = "YukiShima1010" }]
+keywords = ["window-manager", "windows", "radial-menu", "snap", "productivity"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Win32 (MS Windows)",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows :: Windows 11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Desktop Environment :: Window Managers",
+]
+dependencies = ["PySide6-Essentials>=6.7", "numpy>=1.26"]
+
+[project.urls]
+Homepage = "https://github.com/YukiShima1010/wiip"
+Issues = "https://github.com/YukiShima1010/wiip/issues"
+Changelog = "https://github.com/YukiShima1010/wiip/blob/main/CHANGELOG.md"
+Funding = "https://buymeacoffee.com/yukishima1010"
+
+[project.scripts]
+wiip = "wiip.cli:main"
+# exe 版（wiip-cli.exe）と同じ名前でも呼べるようにする
+wiip-cli = "wiip.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["wiip*"]
+
+[tool.setuptools.package-data]
+wiip = ["resources/**/*"]

@@ -1,0 +1,89 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: Tests (Windows)
+    runs-on: windows-latest
+    timeout-minutes: 20
+    env:
+      QT_QPA_PLATFORM: offscreen
+      PYTHONUTF8: "1"
+      WIIP_NO_HELLO: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements-dev.txt
+          python -m pip install -e . --no-deps
+      - name: Tests (unit + UI, offscreen)
+        run: |
+          $env:WIIP_HOME = Join-Path $env:RUNNER_TEMP 'wiip-home'
+          python -m pytest -q
+
+  # The public repository must never contain agent notes, review logs or press material.
+  # Runs only on YukiShima1010/wiip (not on the private development repository).
+  public-guard:
+    name: Public file guard
+    if: github.repository == 'YukiShima1010/wiip'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check forbidden paths
+        run: |
+          set -e
+          bad=0
+          while IFS= read -r line; do
+            p="${line#/}"; p="${p%/}"
+            case "$p" in ''|'#'*) continue ;; esac
+            if [ -n "$(git ls-files -- "$p")" ]; then
+              echo "::error::'$p' must not be in the public repository (see packaging/public-exclude.txt)"
+              bad=1
+            fi
+          done < packaging/public-exclude.txt
+          if git ls-files | grep -Ei '\.(pfx|p12|pvk|key|pem)$'; then
+            echo "::error::Signing keys or certificates are committed"; bad=1
+          fi
+          exit $bad
+
+  build:
+    name: Build (PyInstaller)
+    needs: test
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements-dev.txt
+      - name: Build (unsigned)
+        run: .\packaging\build.ps1 -NoSign
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wiip-windows-unsigned
+          path: dist/*.zip
+          retention-days: 7

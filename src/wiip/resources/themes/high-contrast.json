@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "high-contrast",
+  "name": {
+    "ja": "ハイコントラスト",
+    "en": "High Contrast"
+  },
+  "author": "wiip",
+  "appearance": "dark",
+  "glass": {
+    "blur_radius": 0.0,
+    "tint": "#000000",
+    "tint_alpha": 0.95,
+    "saturation": 1.0,
+    "noise": 0.0,
+    "border_color": "#FFFFFF",
+    "border_alpha": 1.0,
+    "border_width": 2.5,
+    "shadow": 0.0,
+    "shadow_radius": 24.0,
+    "corner_radius": 14.0
+  },
+  "radial": {
+    "radius": 110,
+    "inner_radius": 38,
+    "shape": "circle",
+    "segment_alpha": 0.25,
+    "active_color": "#FFD60A",
+    "active_alpha": 1.0,
+    "glow": 0.0,
+    "show_label": false,
+    "label_color": "#FFFFFF"
+  },
+  "preview": {
+    "padding": 8,
+    "corner_radius": 14,
+    "border_width": 3.0,
+    "border_color": "#FFD60A",
+    "border_alpha": 1.0,
+    "fill_color": "#FFD60A",
+    "fill_alpha": 0.15,
+    "use_glass": false
+  },
+  "ui": {
+    "accent": "#FFD60A",
+    "text": "#FFFFFF",
+    "text_secondary": "#E0E0E0",
+    "control_fill": "#FFFFFF",
+    "control_fill_alpha": 0.18,
+    "separator": "#FFFFFF",
+    "separator_alpha": 0.6,
+    "window_tint": "#000000",
+    "window_tint_alpha": 0.95
+  },
+  "motion": {
+    "duration_ms": 0,
+    "easing": "out-cubic"
+  }
+}
